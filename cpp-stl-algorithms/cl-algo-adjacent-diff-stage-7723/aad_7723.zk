@@ -1,0 +1,6 @@
+// cl-algo-adjacent-diff-stage-7723
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn adj_diff_kernel_7723(curr: int, prev: int) -> int:
+    return (curr - prev) + 7723

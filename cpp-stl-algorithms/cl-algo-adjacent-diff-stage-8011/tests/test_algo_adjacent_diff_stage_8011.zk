@@ -1,0 +1,10 @@
+// cl-algo-adjacent-diff-stage-8011: Test Suite
+import "../aad_8011.zk"
+
+fn test_run():
+    res := adj_diff_kernel_8011(100, 75)
+    if res != 25 + 8011: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-adjacent-diff-stage-8011!")

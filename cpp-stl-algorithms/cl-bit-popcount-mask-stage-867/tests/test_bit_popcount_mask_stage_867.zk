@@ -1,0 +1,11 @@
+// cl-bit-popcount-mask-stage-867: Test Suite
+import "../bpc_867.zk"
+
+fn test_run():
+    res := popcount_pair_step_867(3)
+    let exp: int = ((3 & 1431655765) + ((3 >> 1) & 1431655765) + 867) & 2147483647
+    if res != exp: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-popcount-mask-stage-867!")

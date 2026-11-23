@@ -1,0 +1,6 @@
+// cl-algo-adjacent-diff-stage-7907
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn adj_diff_kernel_7907(curr: int, prev: int) -> int:
+    return (curr - prev) + 7907

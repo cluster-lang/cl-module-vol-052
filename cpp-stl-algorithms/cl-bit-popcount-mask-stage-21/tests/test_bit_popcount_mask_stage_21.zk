@@ -1,0 +1,11 @@
+// cl-bit-popcount-mask-stage-21: Test Suite
+import "../bpc_21.zk"
+
+fn test_run():
+    res := popcount_pair_step_21(3)
+    let exp: int = ((3 & 1431655765) + ((3 >> 1) & 1431655765) + 21) & 2147483647
+    if res != exp: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-popcount-mask-stage-21!")

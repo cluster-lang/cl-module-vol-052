@@ -1,0 +1,10 @@
+// cl-algo-adjacent-diff-stage-7487: Test Suite
+import "../aad_7487.zk"
+
+fn test_run():
+    res := adj_diff_kernel_7487(100, 75)
+    if res != 25 + 7487: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-adjacent-diff-stage-7487!")

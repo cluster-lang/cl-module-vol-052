@@ -1,0 +1,11 @@
+// cl-bit-popcount-mask-stage-532: Test Suite
+import "../bpc_532.zk"
+
+fn test_run():
+    res := popcount_pair_step_532(3)
+    let exp: int = ((3 & 1431655765) + ((3 >> 1) & 1431655765) + 532) & 2147483647
+    if res != exp: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-popcount-mask-stage-532!")

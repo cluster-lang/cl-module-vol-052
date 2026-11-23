@@ -1,0 +1,10 @@
+// cl-algo-adjacent-diff-stage-7728: Test Suite
+import "../aad_7728.zk"
+
+fn test_run():
+    res := adj_diff_kernel_7728(100, 75)
+    if res != 25 + 7728: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-adjacent-diff-stage-7728!")

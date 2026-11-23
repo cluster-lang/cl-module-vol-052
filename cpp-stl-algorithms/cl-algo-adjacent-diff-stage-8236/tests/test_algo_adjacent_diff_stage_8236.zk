@@ -1,0 +1,10 @@
+// cl-algo-adjacent-diff-stage-8236: Test Suite
+import "../aad_8236.zk"
+
+fn test_run():
+    res := adj_diff_kernel_8236(100, 75)
+    if res != 25 + 8236: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-adjacent-diff-stage-8236!")
